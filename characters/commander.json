@@ -1,0 +1,12 @@
+{
+  "name": "SpaceshipCommander",
+  "description": "גבר בן 45, מפקד חללית, שיער קצר מאפיר, עיניים ירוקות, פנים צרות, צלקת קטנה בלחי ומראה עייף.",
+  "preset": "Victor",
+  "face_width_scale": 0.965,
+  "eyes_tint": [0.55, 1.0, 0.48],
+  "under_eye_lightness": 0.43,
+  "hair_groom": "/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Messy",
+  "hair_whiteness": 0.36,
+  "face_texture_resolution": 4096,
+  "assembly": "high"
+}

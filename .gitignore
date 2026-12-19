@@ -1,0 +1,8 @@
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+__pycache__/
+
+# Private commander performance capture frames
+/Content/Movies/CommanderTake/
+/Content/Movies/CommanderTake500/
